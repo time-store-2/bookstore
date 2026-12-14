@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BookStore : achetez et lisez vos livres sur Android</title>
+  <meta name="description" content="BookStore : la librairie numérique dans votre téléphone. Achetez un livre, lisez-le tout de suite dans l'application. Livres protégés, connexion une seule fois. Android 7 ou plus récent.">
+  <meta name="theme-color" content="#2C3E50">
+  <link rel="icon" href="img/favicon-64.png?v=1" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=1">
+
+  <!-- Aperçu quand le lien est partagé sur Facebook / WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BookStore : vos livres dans votre poche">
+  <meta property="og:description" content="Achetez un livre, lisez-le tout de suite dans l'application. Téléchargement gratuit pour Android.">
+  <meta property="og:image" content="https://time-store-2.github.io/bookstore/img/og.png?v=1">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=1">
+  <link rel="stylesheet" href="bookstore.css?v=1">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="BookStore, accueil">
+      <img src="img/icon-192.png?v=1" alt="" width="36" height="36">
+      <span>BookStore</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#fonctions">Fonctions</a>
+      <a href="#comment">Comment ça marche</a>
+      <a href="#faq">Questions</a>
+    </nav>
+    <a class="btn btn-sm btn-dark" href="#telecharger">Télécharger</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div class="hero-copy reveal">
+      <span class="pill"><span class="dot"></span> Application gratuite · Android</span>
+      <h1>Votre librairie <span class="hl">dans la poche.</span></h1>
+      <p class="lead">Achetez un livre, entrez votre clé, lisez-le dans l'application, même sans internet. Pas de PDF qui traîne dans vos fichiers, pas de mot de passe à retaper : vos livres vous attendent.</p>
+      <div class="cta-row">
+        <a class="btn btn-lg btn-primary js-download" href="#telecharger" data-missing="Le téléchargement ouvre très bientôt.">Télécharger BookStore</a>
+        <a class="btn btn-lg btn-ghost" href="#comment">Comment ça marche</a>
+      </div>
+      <ul class="hero-proof">
+        <li><b>Gratuit</b> à installer</li>
+        <li><b>Une seule</b> connexion</li>
+        <li><b>Hors connexion</b> après achat</li>
+      </ul>
+    </div>
+    <div class="hero-visual reveal" aria-hidden="true">
+      <div class="book-stack">
+        <div class="bk bk-1"><span>Roman</span></div>
+        <div class="bk bk-2"><span>Business</span></div>
+        <div class="bk bk-3"><span>Développement personnel</span></div>
+        <img class="bk-logo" src="img/icon-512.png?v=1" alt="" width="200" height="200">
+      </div>
+      <div class="chip chip-a"><span class="chip-ic ok">✓</span><div><small>Achat confirmé</small><b>Livre ajouté</b></div></div>
+      <div class="chip chip-b"><span class="chip-ic warn">✈</span><div><small>Mode avion</small><b>Lecture hors ligne</b></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="pain">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--or)">Le problème</p>
+    <h2 class="reveal">Lire un livre numérique, ça ne devrait pas être un parcours du combattant.</h2>
+    <div class="pain-grid">
+      <div class="pain-card reveal"><span class="emoji">📎</span><p>Le PDF reçu sur WhatsApp, perdu au milieu de 400 photos et messages vocaux.</p></div>
+      <div class="pain-card reveal"><span class="emoji">🔑</span><p>Le site qui redemande le mot de passe à chaque visite. Mot de passe oublié, évidemment.</p></div>
+      <div class="pain-card reveal"><span class="emoji">🏴‍☠️</span><p>Pour l'auteur : son livre copié et partagé gratuitement le lendemain de la sortie.</p></div>
+    </div>
+    <p class="pain-answer reveal">BookStore range vos livres au même endroit, <b>vous garde connecté</b> et <b>protège le travail des auteurs</b>.</p>
+  </div>
+</section>
+
+<section class="features" id="fonctions">
+  <div class="wrap">
+    <p class="eyebrow">Fonctions</p>
+    <h2 class="reveal">Tout ce qu'il faut pour acheter et lire. Rien de plus.</h2>
+    <div class="bento">
+      <article class="card card-wide reveal">
+        <span class="ic">📚</span>
+        <div class="card-text">
+          <h3>Un catalogue clair</h3>
+          <p>Parcourez les catégories, filtrez, cherchez un titre ou un auteur. Le prix de chaque livre est affiché avant l'achat.</p>
+        </div>
+      </article>
+      <article class="card card-wide card-dark reveal">
+        <span class="ic">🔒</span>
+        <div class="card-text">
+          <h3>Livres protégés</h3>
+          <p>Les livres se lisent dans l'application : pas de fichier à copier, captures d'écran bloquées. Les auteurs sont payés pour leur travail, c'est comme ça qu'il y aura d'autres livres.</p>
+        </div>
+      </article>
+      <article class="card reveal">
+        <span class="ic">💳</span>
+        <h3>Une clé par livre</h3>
+        <p>Paiement sécurisé sur Chariow. Vous recevez une clé de licence : collez-la dans l'application, le livre est débloqué.</p>
+      </article>
+      <article class="card reveal">
+        <span class="ic">✅</span>
+        <h3>Connecté pour de bon</h3>
+        <p>Vous vous connectez une fois. Ensuite, l'application s'ouvre directement sur vos livres.</p>
+      </article>
+      <article class="card reveal">
+        <span class="ic">📖</span>
+        <h3>Votre bibliothèque</h3>
+        <p>Tous vos achats au même endroit, prêts à être ouverts.</p>
+      </article>
+      <article class="card reveal">
+        <span class="ic">📱</span>
+        <h3>Lecture hors connexion</h3>
+        <p>Un livre acheté est rangé, chiffré, dans votre téléphone. Pas de réseau ? Vous lisez quand même.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="steps" id="comment">
+  <div class="wrap">
+    <p class="eyebrow">Comment ça marche</p>
+    <h2 class="reveal">Quatre étapes, et vous lisez.</h2>
+    <ol class="step-list">
+      <li class="reveal"><span class="num">1</span><h3>Installez</h3><p>Téléchargez l'application sur cette page et créez votre compte : nom, e-mail, mot de passe.</p></li>
+      <li class="reveal"><span class="num">2</span><h3>Achetez</h3><p>Choisissez votre livre dans l'application, payez-le sur la page Chariow et recevez votre clé de licence.</p></li>
+      <li class="reveal"><span class="num">3</span><h3>Débloquez</h3><p>Collez la clé dans l'application, sur la page du livre. Le livre est à vous.</p></li>
+      <li class="reveal"><span class="num">4</span><h3>Lisez</h3><p>Le livre arrive dans votre bibliothèque. Ouvrez-le quand vous voulez, même en mode avion.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="download" id="telecharger">
+  <div class="wrap download-in">
+    <div class="reveal">
+      <p class="eyebrow" style="color:var(--or)">Téléchargement</p>
+      <h2>Installez BookStore <span class="js-version"></span></h2>
+      <p class="lead">Fichier d'installation Android (APK), gratuit, téléchargé directement depuis notre site.</p>
+      <div class="cta-row">
+        <a class="btn btn-lg btn-primary js-download" href="https://github.com/time-store-2/bookstore/releases/latest/download/bookstore.apk" data-missing="Le téléchargement ouvre très bientôt.">⬇ Télécharger l'APK</a>
+      </div>
+      <p class="small js-size">Android 7 ou plus récent</p>
+    </div>
+    <ol class="install reveal">
+      <li>Touchez <b>Télécharger l'APK</b> et attendez la fin du téléchargement.</li>
+      <li>Ouvrez le fichier <b>bookstore.apk</b> (notification ou dossier Téléchargements).</li>
+      <li>Si le téléphone le demande, autorisez l'installation depuis votre navigateur.</li>
+      <li>Touchez <b>Installer</b>, puis <b>Ouvrir</b>. Créez votre compte, c'est fini.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap narrow">
+    <p class="eyebrow">Questions</p>
+    <h2>Les réponses, sans détour.</h2>
+    <details>
+      <summary>L'application est-elle gratuite ?</summary>
+      <p>Oui, l'installation et le compte sont gratuits. Vous payez les livres que vous achetez, au prix affiché sur chaque livre.</p>
+    </details>
+    <details>
+      <summary>Pourquoi l'application n'est pas sur le Play Store ?</summary>
+      <p>Nous distribuons BookStore directement depuis ce site : les mises à jour arrivent plus vite et sans intermédiaire. Le fichier est signé par nous ; ne l'installez que depuis cette page.</p>
+    </details>
+    <details>
+      <summary>Faut-il internet pour lire ?</summary>
+      <p>Seulement pour acheter et débloquer le livre. Ensuite il est enregistré, chiffré, dans l'application : vous le lisez sans internet. Si vous vous déconnectez du compte, les livres enregistrés sont effacés du téléphone ; reconnectez-vous et ils reviennent.</p>
+    </details>
+    <details>
+      <summary>Comment fonctionne la clé de licence ?</summary>
+      <p>Chaque livre a sa clé. Après le paiement sur Chariow, vous recevez une clé. Dans l'application, ouvrez le livre et collez la clé : il est débloqué sur votre compte, pour toujours.</p>
+    </details>
+    <details>
+      <summary>Puis-je télécharger le PDF ou faire des captures d'écran ?</summary>
+      <p>Non. Les livres se lisent uniquement dans l'application et les captures d'écran sont bloquées. C'est la règle qui protège les auteurs, et elle ne change pas.</p>
+    </details>
+    <details>
+      <summary>Puis-je utiliser mon compte sur deux téléphones ?</summary>
+      <p>Un compte = un téléphone connecté à la fois. Si vous vous connectez sur un nouveau téléphone, l'ancien est déconnecté. Vos achats restent sur votre compte : rien n'est perdu.</p>
+    </details>
+    <details>
+      <summary>Dois-je me reconnecter souvent ?</summary>
+      <p>Non. Vous restez connecté tant que vous ouvrez l'application de temps en temps. Après six mois sans l'ouvrir, on vous redemande votre mot de passe.</p>
+    </details>
+    <details>
+      <summary>Puis-je être remboursé ?</summary>
+      <p>Un livre numérique acheté est accessible immédiatement, il n'est donc pas remboursé. En cas de problème de paiement ou de livre qui ne s'ouvre pas, écrivez au support : nous réglons le problème.</p>
+    </details>
+    <details>
+      <summary>Je n'arrive pas à installer le fichier.</summary>
+      <p>Autorisez l'installation depuis votre navigateur quand Android le demande (Paramètres → Applications → Installer des applis inconnues). Toujours bloqué ? <a class="js-whatsapp" href="#" data-text="Bonjour, je n'arrive pas à installer BookStore.">Écrivez-nous sur WhatsApp</a>.</p>
+    </details>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap final-in reveal">
+    <img src="img/icon-192.png?v=1" alt="" width="84" height="84">
+    <h2>Votre prochain livre vous attend.</h2>
+    <p>Gratuit à installer. Une connexion, et c'est parti.</p>
+    <a class="btn btn-lg btn-primary js-download" href="#telecharger" data-missing="Le téléchargement ouvre très bientôt.">Télécharger BookStore</a>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div class="brand"><img src="img/icon-192.png?v=1" alt="" width="28" height="28"><span>BookStore</span></div>
+    <nav aria-label="Liens utiles">
+      <a href="confidentialite.html">Confidentialité</a>
+      <a href="conditions.html">Conditions</a>
+      <a class="js-whatsapp" href="#" data-text="Bonjour, j'ai une question sur BookStore.">Support WhatsApp</a>
+    </nav>
+    <p class="small">© <span class="js-year">2026</span> BookStore</p>
+  </div>
+</footer>
+
+<a class="sticky-cta btn btn-primary js-download" href="#telecharger">Télécharger BookStore</a>
+
+<script src="main.js?v=1" defer></script>
+<!-- Statistiques de visite Cloudflare : sans cookie -->
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4ee7628694aa4d75bf3388a58698ab38"}'></script>
+</body>
+</html>

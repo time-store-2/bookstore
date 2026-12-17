@@ -1,9 +1,10 @@
 {
-  "version": "1.0.2",
-  "build": 3,
+  "version": "1.0.3",
+  "build": 4,
   "apk_url": "https://github.com/time-store-2/bookstore/releases/latest/download/bookstore.apk",
   "apk_size_mb": 64,
   "notes": [
+    "Connexion plus fiable : plus de déconnexion quand le serveur tarde à répondre",
     "Restez connecté : plus besoin de retaper votre mot de passe",
     "Lecture hors connexion des livres achetés",
     "Déblocage d'un livre avec sa clé de licence"
